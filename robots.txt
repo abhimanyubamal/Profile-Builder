@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhimanyubamal.github.io/Profile-Builder/sitemap.xml
